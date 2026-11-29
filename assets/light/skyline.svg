@@ -76,6 +76,7 @@ text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue'
 <circle cx="555.9" cy="87.0" r="1.25" fill="#b9a0bb" opacity="0.9"><animate attributeName="opacity" values="0.9;0.18;0.9" dur="2.78s" begin="4.09s" repeatCount="indefinite"/></circle>
 <circle cx="770.6" cy="113.9" r="0.83" fill="#b9a0bb" opacity="0.9"><animate attributeName="opacity" values="0.9;0.18;0.9" dur="4.29s" begin="0.21s" repeatCount="indefinite"/></circle>
 <circle cx="46.4" cy="137.4" r="0.85" fill="#b9a0bb" opacity="0.9"><animate attributeName="opacity" values="0.9;0.18;0.9" dur="4.97s" begin="3.60s" repeatCount="indefinite"/></circle>
+<g clip-path="url(#above)"><g><circle cx="174.3" cy="196.5" r="13" fill="#e4d2e2"/><path d="M174.3 183.5 A13 13 0 0 0 174.3 209.5 A5.63 13 0 0 0 174.3 183.5Z" fill="#ffffff"/></g></g>
 <rect x="28.0" y="226.7" width="18.1" height="25.3" fill="#e6d3e2"/>
 <rect x="42.5" y="227.7" width="22.0" height="24.3" fill="#e6d3e2"/>
 <rect x="63.0" y="209.7" width="30.3" height="42.3" fill="#e6d3e2"/>
@@ -294,9 +295,10 @@ text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue'
 <rect x="822.4" y="176" width="12.5" height="76" fill="#4c2d3c"/>
 <path d="M824.5 216h3v3.4h-3z" fill="#5a3747"/>
 <g><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.6319;0.6519;.9;.95;1" dur="14.0s" repeatCount="indefinite"/><path d="M824.5 180h3v3.4h-3zM824.5 204h3v3.4h-3zM824.5 234h3v3.4h-3z" fill="#ffe3a3"/><path d="M829.9 180h3v3.4h-3zM824.5 192h3v3.4h-3zM824.5 198h3v3.4h-3zM829.9 204h3v3.4h-3zM829.9 210h3v3.4h-3zM829.9 216h3v3.4h-3zM824.5 222h3v3.4h-3zM824.5 228h3v3.4h-3zM829.9 228h3v3.4h-3zM829.9 234h3v3.4h-3zM824.5 240h3v3.4h-3zM829.9 240h3v3.4h-3zM829.9 246h3v3.4h-3z" fill="#ffcf6e"/><path d="M824.5 186h3v3.4h-3zM829.9 186h3v3.4h-3zM829.9 192h3v3.4h-3zM829.9 198h3v3.4h-3zM824.5 210h3v3.4h-3zM829.9 222h3v3.4h-3zM824.5 246h3v3.4h-3z" fill="#ff8a9a"/></g>
-<rect x="838.0" y="230" width="12.5" height="22" fill="#513040"/>
-<line x1="844.2" y1="230" x2="844.2" y2="220" stroke="#513040" stroke-width="1.4"/><circle cx="844.2" cy="219" r="2" fill="#d7263d"><animate attributeName="opacity" values="1;1;.1;.1" keyTimes="0;.5;.55;1" dur="1.6s" repeatCount="indefinite"/></circle>
-<path d="M840.0 234h3v3.4h-3zM845.4 234h3v3.4h-3zM840.0 240h3v3.4h-3zM845.4 240h3v3.4h-3zM840.0 246h3v3.4h-3zM845.4 246h3v3.4h-3z" fill="#5a3747"/>
+<rect x="838.0" y="218" width="12.5" height="34" fill="#513040"/>
+<line x1="844.2" y1="218" x2="844.2" y2="208" stroke="#513040" stroke-width="1.4"/><circle cx="844.2" cy="207" r="2" fill="#d7263d"><animate attributeName="opacity" values="1;1;.1;.1" keyTimes="0;.5;.55;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<path d="M840.0 222h3v3.4h-3zM845.4 222h3v3.4h-3zM845.4 228h3v3.4h-3zM840.0 234h3v3.4h-3zM840.0 240h3v3.4h-3zM845.4 240h3v3.4h-3zM840.0 246h3v3.4h-3zM845.4 246h3v3.4h-3z" fill="#5a3747"/>
+<g><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.6429;0.6629;.9;.95;1" dur="14.0s" repeatCount="indefinite"/><path d="M840.0 228h3v3.4h-3z" fill="#ffe3a3"/><path d="M845.4 234h3v3.4h-3z" fill="#ff8a9a"/></g>
 <rect x="0" y="252" width="880" height="48" fill="#fffafb" clip-path="url(#frame)"/>
 <rect x="24" y="252" width="832" height="2" rx="1" fill="#f0c4ce"/>
 <text x="45.0" y="274" font-size="10.5" class="mu m">Dec</text>
