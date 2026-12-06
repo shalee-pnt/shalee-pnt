@@ -1,40 +1,40 @@
 {
  "daily": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "party": [
    [
-    64,
-    41
+    50,
+    89
    ],
    [
-    21,
-    57
+    92,
+    77
    ],
    [
-    54,
-    40
+    70,
+    86
    ],
    [
-    79,
-    14
+    28,
+    84
    ],
    [
-    76,
-    37
+    19,
+    32
    ],
    [
-    62,
-    26
+    87,
+    10
    ]
   ],
-  "nature": 9,
-  "bug": "heisenbuzz",
-  "bug_level": 54
+  "nature": 12,
+  "bug": "racecondor",
+  "bug_level": 61
  },
  "stats": {
   "trainer_id": "35309",
-  "days": 410,
-  "contributions": 561,
+  "days": 411,
+  "contributions": 562,
   "merged_prs": 35,
   "orgs": 2,
   "repos": 11,
@@ -1940,7 +1940,7 @@
     ],
     [
      "2026-12-01",
-     4,
+     3,
      2
     ],
     [
@@ -1967,8 +1967,13 @@
    [
     [
      "2026-12-06",
-     0,
+     2,
      0
+    ],
+    [
+     "2026-12-07",
+     0,
+     1
     ]
    ]
   ]
@@ -2086,18 +2091,16 @@
   }
  },
  "throws": {
-  "2026-12-06": [
-   "codebyhaamza"
-  ]
+  "2026-12-07": []
  },
  "trainers": [
   "shalee-pnt",
   "codebyhaamza"
  ],
  "insights": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "private": true,
-  "commits": 274,
+  "commits": 276,
   "repos": 12,
   "hours": [
    4,
@@ -2121,7 +2124,7 @@
    6,
    4,
    6,
-   7,
+   9,
    8,
    1
   ],
@@ -2132,26 +2135,26 @@
    61,
    47,
    17,
-   6
+   8
   ],
   "office": 195,
-  "after": 37,
-  "weekend": 23,
+  "after": 39,
+  "weekend": 25,
   "languages": [
    [
     "Python",
     "#3572A5",
-    58.4
+    58.6
    ],
    [
     "HTML",
     "#e34c26",
-    17.0
+    16.9
    ],
    [
     "JavaScript",
     "#f1e05a",
-    9.8
+    9.7
    ],
    [
     "CSS",
@@ -2166,7 +2169,7 @@
    [
     "TypeScript",
     "#3178c6",
-    2.5
+    2.4
    ],
    [
     "Other",
@@ -2178,10 +2181,10 @@
    "atk": 57,
    "def": 66,
    "spa": 20,
-   "spd": 45
+   "spd": 47
   },
   "prs": {
-   "opened": 38,
+   "opened": 39,
    "merged": 35,
    "median_hours": 5.993055555555555,
    "reviews": 107,
