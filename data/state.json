@@ -1981,6 +1981,12 @@
  "log": [
   {
    "login": "CodeByHaamza",
+   "bug": "racecondor",
+   "caught": false,
+   "date": "2026-12-07"
+  },
+  {
+   "login": "CodeByHaamza",
    "bug": "heisenbuzz",
    "caught": false,
    "date": "2026-12-06"
@@ -2088,10 +2094,16 @@
   "infiniloop": {
    "caught": 0,
    "escaped": 2
+  },
+  "racecondor": {
+   "caught": 0,
+   "escaped": 1
   }
  },
  "throws": {
-  "2026-12-07": []
+  "2026-12-07": [
+   "codebyhaamza"
+  ]
  },
  "trainers": [
   "shalee-pnt",
