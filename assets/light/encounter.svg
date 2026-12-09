@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 290" width="880" height="290" role="img" aria-labelledby="title desc">
 <title id="title">Wild encounter · Undefinedeon</title>
-<desc id="desc">A wild Undefinedeon (Ghost type, level 11) appeared. Bugdex entry: Its type is unknown. So is its value.</desc>
+<desc id="desc">A wild Undefinedeon (Ghost type, level 27) appeared. Bugdex entry: Its type is unknown. So is its value.</desc>
 <style>
 text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif}
 .m{font-family:ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace}
@@ -29,7 +29,7 @@ text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue'
 <rect x="1" y="1" width="878" height="288" rx="24" fill="none" stroke="#f0c4ce" stroke-width="1.5"/>
 <rect x="28" y="26" width="392" height="110" rx="16" fill="#ffffff" stroke="#f0c4ce"/>
 <text x="48" y="60" class="b" font-size="21">UNDEFINEDEON</text>
-<text x="400" y="60" text-anchor="end" class="b m" font-size="15"><tspan class="mu" font-size="11">Lv.</tspan> 11</text>
+<text x="400" y="60" text-anchor="end" class="b m" font-size="15"><tspan class="mu" font-size="11">Lv.</tspan> 27</text>
 <rect x="48.0" y="72.0" width="47.5" height="18" rx="9.0" fill="#7c6cf0"/><text x="71.7" y="84.4" text-anchor="middle" class="b" font-size="9.5" fill="#ffffff" letter-spacing=".6">GHOST</text>
 <text x="105.5" y="85" font-size="12.5" class="mu m">Bugdex #001</text>
 <text x="48" y="118" font-size="11" class="b m" fill="#d7263d">CATCH</text>

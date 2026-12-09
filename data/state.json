@@ -1,39 +1,39 @@
 {
  "daily": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "party": [
    [
-    28,
-    83
+    84,
+    48
    ],
    [
-    70,
+    42,
+    53
+   ],
+   [
+    71,
+    55
+   ],
+   [
+    16,
     75
    ],
    [
-    68,
-    70
+    52,
+    39
    ],
    [
-    46,
-    26
-   ],
-   [
-    48,
-    43
-   ],
-   [
-    88,
-    52
+    72,
+    81
    ]
   ],
-  "nature": 10,
+  "nature": 3,
   "bug": "undefinedeon",
-  "bug_level": 11
+  "bug_level": 27
  },
  "stats": {
   "trainer_id": "35309",
-  "days": 412,
+  "days": 413,
   "contributions": 568,
   "merged_prs": 38,
   "orgs": 2,
@@ -1979,6 +1979,11 @@
      "2026-12-08",
      5,
      2
+    ],
+    [
+     "2026-12-09",
+     0,
+     3
     ]
    ]
   ]
@@ -2106,16 +2111,16 @@
   }
  },
  "throws": {
-  "2026-12-08": []
+  "2026-12-09": []
  },
  "trainers": [
   "shalee-pnt",
   "codebyhaamza"
  ],
  "insights": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "private": true,
-  "commits": 277,
+  "commits": 279,
   "repos": 12,
   "hours": [
    4,
@@ -2127,12 +2132,12 @@
    0,
    2,
    21,
-   32,
+   33,
    29,
    45,
    22,
    7,
-   20,
+   21,
    22,
    31,
    7,
@@ -2145,31 +2150,31 @@
   ],
   "weekdays": [
    37,
-   58,
+   60,
    49,
    61,
    47,
    17,
    8
   ],
-  "office": 195,
+  "office": 197,
   "after": 39,
   "weekend": 25,
   "languages": [
    [
     "Python",
     "#3572A5",
-    58.4
+    58.6
    ],
    [
     "HTML",
     "#e34c26",
-    16.9
+    16.8
    ],
    [
     "JavaScript",
     "#f1e05a",
-    9.7
+    9.6
    ],
    [
     "CSS",
@@ -2184,27 +2189,27 @@
    [
     "TypeScript",
     "#3178c6",
-    2.5
+    2.4
    ],
    [
     "Other",
     "#8b949e",
-    4.7
+    4.8
    ]
   ],
   "kinds": {
    "atk": 57,
    "def": 67,
    "spa": 20,
-   "spd": 47
+   "spd": 48
   },
   "prs": {
-   "opened": 39,
-   "merged": 36,
-   "median_hours": 8.110972222222223,
-   "reviews": 108,
-   "additions": 66582,
-   "deletions": 716
+   "opened": 40,
+   "merged": 38,
+   "median_hours": 10.240694444444443,
+   "reviews": 110,
+   "additions": 67077,
+   "deletions": 728
   }
  }
 }
