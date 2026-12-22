@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 500" width="880" height="500" role="img" aria-labelledby="title desc">
 <title id="title">Trainer card · shalee-pnt</title>
-<desc id="desc">Trainer card for shalee-pnt: Normal-type developer, work-study at a city hall. 660 contributions this year, 44 merged pull requests, 7 of 8 badges. Partner: Dunsparce, peckish, affection 5/5, fullness 0/5, enjoyment 0/5.</desc>
+<desc id="desc">Trainer card for shalee-pnt: Normal-type developer, work-study at a city hall. 660 contributions this year, 46 merged pull requests, 7 of 8 badges. Partner: Dunsparce, peckish, affection 5/5, fullness 0/5, enjoyment 0/5.</desc>
 <style>
 text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif}
 .m{font-family:ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace}
@@ -33,7 +33,7 @@ text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue'
 <text x="290" y="273" class="b" font-size="19">660 / year</text>
 <line x1="290" y1="283" x2="510" y2="283" stroke="#f0c4ce" stroke-dasharray="2 4"/>
 <text x="40" y="308" class="lb">MERGED PRs</text>
-<text x="40" y="331" class="b" font-size="19">44</text>
+<text x="40" y="331" class="b" font-size="19">46</text>
 <line x1="40" y1="341" x2="260" y2="341" stroke="#f0c4ce" stroke-dasharray="2 4"/>
 <text x="290" y="308" class="lb">TEAMS</text>
 <text x="290" y="331" class="b" font-size="19">2 orgs · 12 repos</text>
