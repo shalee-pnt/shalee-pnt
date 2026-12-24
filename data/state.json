@@ -1,39 +1,39 @@
 {
  "daily": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "party": [
    [
-    87,
-    45
+    43,
+    32
    ],
    [
-    94,
-    50
-   ],
-   [
-    52,
-    34
-   ],
-   [
-    71,
-    8
+    59,
+    21
    ],
    [
     31,
-    78
+    59
    ],
    [
-    73,
-    18
+    51,
+    16
+   ],
+   [
+    64,
+    76
+   ],
+   [
+    38,
+    77
    ]
   ],
-  "nature": 0,
-  "bug": "racecondor",
-  "bug_level": 47
+  "nature": 5,
+  "bug": "segfaultoise",
+  "bug_level": 51
  },
  "stats": {
   "trainer_id": "35309",
-  "days": 428,
+  "days": 429,
   "contributions": 665,
   "merged_prs": 46,
   "orgs": 2,
@@ -1996,6 +1996,12 @@
  "log": [
   {
    "login": "CodeByHaamza",
+   "bug": "segfaultoise",
+   "caught": true,
+   "date": "2026-12-25"
+  },
+  {
+   "login": "CodeByHaamza",
    "bug": "undefinedeon",
    "caught": false,
    "date": "2026-12-19"
@@ -2107,12 +2113,6 @@
    "bug": "off-by-onyx",
    "caught": false,
    "date": "2026-11-07"
-  },
-  {
-   "login": "shalee-pnt",
-   "bug": "conflictwin",
-   "caught": false,
-   "date": "2026-11-05"
   }
  ],
  "dex": {
@@ -2129,7 +2129,7 @@
    "escaped": 4
   },
   "segfaultoise": {
-   "caught": 0,
+   "caught": 1,
    "escaped": 1
   },
   "undefinedeon": {
@@ -2146,7 +2146,9 @@
   }
  },
  "throws": {
-  "2026-12-24": []
+  "2026-12-25": [
+   "codebyhaamza"
+  ]
  },
  "trainers": [
   "shalee-pnt",
