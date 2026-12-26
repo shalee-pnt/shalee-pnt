@@ -1,39 +1,39 @@
 {
  "daily": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "party": [
    [
-    43,
-    32
+    45,
+    79
    ],
    [
-    59,
-    21
+    90,
+    8
    ],
    [
-    31,
-    59
+    74,
+    83
    ],
    [
-    51,
-    16
+    27,
+    10
    ],
    [
-    64,
-    76
+    50,
+    88
    ],
    [
-    38,
-    77
+    84,
+    47
    ]
   ],
-  "nature": 5,
-  "bug": "segfaultoise",
-  "bug_level": 51
+  "nature": 0,
+  "bug": "heisenbuzz",
+  "bug_level": 32
  },
  "stats": {
   "trainer_id": "35309",
-  "days": 429,
+  "days": 430,
   "contributions": 669,
   "merged_prs": 48,
   "orgs": 2,
@@ -1994,6 +1994,11 @@
      "2026-12-25",
      4,
      5
+    ],
+    [
+     "2026-12-26",
+     0,
+     6
     ]
    ]
   ]
@@ -2151,18 +2156,16 @@
   }
  },
  "throws": {
-  "2026-12-25": [
-   "codebyhaamza"
-  ]
+  "2026-12-26": []
  },
  "trainers": [
   "shalee-pnt",
   "codebyhaamza"
  ],
  "insights": {
-  "date": "2026-12-24",
+  "date": "2026-12-26",
   "private": true,
-  "commits": 331,
+  "commits": 338,
   "repos": 14,
   "hours": [
    14,
@@ -2183,10 +2186,10 @@
    22,
    31,
    11,
-   8,
-   7,
+   9,
+   9,
    10,
-   21,
+   25,
    15,
    5
   ],
@@ -2194,24 +2197,24 @@
    41,
    69,
    56,
-   77,
-   51,
+   80,
+   55,
    20,
    17
   ],
   "office": 199,
-  "after": 81,
+  "after": 88,
   "weekend": 37,
   "languages": [
    [
     "Python",
     "#3572A5",
-    52.5
+    52.3
    ],
    [
     "HTML",
     "#e34c26",
-    14.2
+    14.0
    ],
    [
     "Ren'Py",
@@ -2221,12 +2224,12 @@
    [
     "JavaScript",
     "#f1e05a",
-    8.5
+    8.3
    ],
    [
     "TypeScript",
     "#3178c6",
-    3.8
+    3.9
    ],
    [
     "CSS",
@@ -2236,22 +2239,22 @@
    [
     "Other",
     "#8b949e",
-    7.6
+    8.2
    ]
   ],
   "kinds": {
    "atk": 59,
-   "def": 67,
+   "def": 68,
    "spa": 20,
-   "spd": 51
+   "spd": 54
   },
   "prs": {
-   "opened": 48,
-   "merged": 46,
-   "median_hours": 10.240694444444443,
-   "reviews": 133,
-   "additions": 231147,
-   "deletions": 94174
+   "opened": 52,
+   "merged": 48,
+   "median_hours": 8.110972222222223,
+   "reviews": 135,
+   "additions": 231202,
+   "deletions": 94178
   }
  }
 }
