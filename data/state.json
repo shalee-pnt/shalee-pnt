@@ -1,40 +1,40 @@
 {
  "daily": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "party": [
    [
-    58,
-    65
+    80,
+    99
    ],
    [
-    35,
-    81
+    68,
+    73
    ],
    [
-    29,
-    16
+    69,
+    61
    ],
    [
-    42,
-    34
+    54,
+    50
    ],
    [
-    62,
-    64
+    60,
+    99
    ],
    [
-    18,
-    9
+    12,
+    15
    ]
   ],
-  "nature": 6,
-  "bug": "memleech",
-  "bug_level": 32
+  "nature": 1,
+  "bug": "conflictwin",
+  "bug_level": 13
  },
  "stats": {
   "trainer_id": "35309",
-  "days": 431,
-  "contributions": 669,
+  "days": 432,
+  "contributions": 672,
   "merged_prs": 48,
   "orgs": 2,
   "repos": 12,
@@ -1967,8 +1967,13 @@
    [
     [
      "2026-12-27",
-     0,
+     3,
      0
+    ],
+    [
+     "2026-12-28",
+     0,
+     1
     ]
    ]
   ]
@@ -2126,16 +2131,16 @@
   }
  },
  "throws": {
-  "2026-12-27": []
+  "2026-12-28": []
  },
  "trainers": [
   "shalee-pnt",
   "codebyhaamza"
  ],
  "insights": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "private": true,
-  "commits": 338,
+  "commits": 341,
   "repos": 14,
   "hours": [
    14,
@@ -2160,7 +2165,7 @@
    9,
    10,
    25,
-   15,
+   18,
    5
   ],
   "weekdays": [
@@ -2170,31 +2175,31 @@
    80,
    55,
    20,
-   17
+   20
   ],
   "office": 199,
-  "after": 88,
-  "weekend": 37,
+  "after": 91,
+  "weekend": 40,
   "languages": [
    [
     "Python",
     "#3572A5",
-    52.3
+    52.0
    ],
    [
     "HTML",
     "#e34c26",
-    14.0
+    13.9
    ],
    [
     "Ren'Py",
     "#ff7f7f",
-    9.7
+    10.4
    ],
    [
     "JavaScript",
     "#f1e05a",
-    8.3
+    8.2
    ],
    [
     "TypeScript",
@@ -2204,12 +2209,12 @@
    [
     "CSS",
     "#663399",
-    3.6
+    3.5
    ],
    [
     "Other",
     "#8b949e",
-    8.2
+    8.1
    ]
   ],
   "kinds": {
