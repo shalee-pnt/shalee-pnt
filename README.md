@@ -74,10 +74,11 @@ My specialty is the **Normal type**. Like Larry, my favourite Elite Four member,
 <!-- encounter:start -->
 <p align="center"><a href="https://github.com/shalee-pnt/shalee-pnt/issues/new?title=catch%3A%20throw%20a%20Pok%C3%A9%20Ball&body=Just%20press%20%2A%2ACreate%2A%2A%20%28or%20%2A%2ASubmit%20new%20issue%2A%2A%29.%0A%0AA%20GitHub%20Action%20throws%20the%20ball%20at%20today%27s%20wild%20bug%20and%20replies%20here%20within%20a%20minute%20or%20two.%20One%20throw%20per%20trainer%20per%20day."><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/button.svg"><img alt="Throw a Poké Ball" src="assets/light/button.svg" width="300"></picture></a></p>
 
-<p align="center"><sub><b>Bugdex</b> 4/8 species caught by visitors · 21 throws · 2 trainers · a new bug appears every day at midnight (Paris)</sub></p>
+<p align="center"><sub><b>Bugdex</b> 4/8 species caught by visitors · 22 throws · 2 trainers · a new bug appears every day at midnight (Paris)</sub></p>
 
 | Trainer | Bug | Result | Date |
 |:--|:--|:--|:--|
+| [@shalee-pnt](https://github.com/shalee-pnt) | Conflictwin | broke free | 2026-12-28 |
 | [@CodeByHaamza](https://github.com/CodeByHaamza) | Segfaultoise | caught | 2026-12-25 |
 | [@CodeByHaamza](https://github.com/CodeByHaamza) | Undefinedeon | broke free | 2026-12-19 |
 | [@shalee-pnt](https://github.com/shalee-pnt) | Racecondor | broke free | 2026-12-15 |
@@ -85,7 +86,6 @@ My specialty is the **Normal type**. Like Larry, my favourite Elite Four member,
 | [@CodeByHaamza](https://github.com/CodeByHaamza) | Heisenbuzz | broke free | 2026-12-14 |
 | [@CodeByHaamza](https://github.com/CodeByHaamza) | Racecondor | caught | 2026-12-13 |
 | [@CodeByHaamza](https://github.com/CodeByHaamza) | Racecondor | broke free | 2026-12-07 |
-| [@CodeByHaamza](https://github.com/CodeByHaamza) | Heisenbuzz | broke free | 2026-12-06 |
 <!-- encounter:end -->
 
 ---

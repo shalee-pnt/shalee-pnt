@@ -1980,6 +1980,12 @@
  },
  "log": [
   {
+   "login": "shalee-pnt",
+   "bug": "conflictwin",
+   "caught": false,
+   "date": "2026-12-28"
+  },
+  {
    "login": "CodeByHaamza",
    "bug": "segfaultoise",
    "caught": true,
@@ -2092,18 +2098,12 @@
    "bug": "off-by-onyx",
    "caught": true,
    "date": "2026-11-08"
-  },
-  {
-   "login": "shalee-pnt",
-   "bug": "off-by-onyx",
-   "caught": false,
-   "date": "2026-11-07"
   }
  ],
  "dex": {
   "conflictwin": {
    "caught": 0,
-   "escaped": 1
+   "escaped": 2
   },
   "off-by-onyx": {
    "caught": 2,
@@ -2131,7 +2131,9 @@
   }
  },
  "throws": {
-  "2026-12-28": []
+  "2026-12-28": [
+   "shalee-pnt"
+  ]
  },
  "trainers": [
   "shalee-pnt",
