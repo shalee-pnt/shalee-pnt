@@ -1,40 +1,40 @@
 {
  "daily": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "party": [
    [
-    80,
-    99
+    20,
+    32
    ],
    [
-    68,
-    73
+    55,
+    31
    ],
    [
-    69,
-    61
+    17,
+    66
    ],
    [
-    54,
-    50
+    65,
+    64
    ],
    [
-    60,
-    99
+    78,
+    9
    ],
    [
-    12,
-    15
+    53,
+    34
    ]
   ],
-  "nature": 1,
-  "bug": "conflictwin",
-  "bug_level": 13
+  "nature": 8,
+  "bug": "heisenbuzz",
+  "bug_level": 43
  },
  "stats": {
   "trainer_id": "35309",
-  "days": 432,
-  "contributions": 672,
+  "days": 433,
+  "contributions": 675,
   "merged_prs": 48,
   "orgs": 2,
   "repos": 12,
@@ -1972,8 +1972,13 @@
     ],
     [
      "2026-12-28",
-     0,
+     3,
      1
+    ],
+    [
+     "2026-12-29",
+     0,
+     2
     ]
    ]
   ]
@@ -2131,16 +2136,14 @@
   }
  },
  "throws": {
-  "2026-12-28": [
-   "shalee-pnt"
-  ]
+  "2026-12-29": []
  },
  "trainers": [
   "shalee-pnt",
   "codebyhaamza"
  ],
  "insights": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "private": true,
   "commits": 341,
   "repos": 14,
